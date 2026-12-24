@@ -23,6 +23,7 @@ We welcome all kinds of contributions! Whether you'd like to suggest a new icon 
 - [LineIcons](https://lineicons.com/) - Create stunning designs with 5300+ Free and Premium Icons.
 - [tabler-icons](https://tabler.io/icons) - A set of over 5500 free MIT-licensed high-quality SVG icons for you to use in your web projects.
 - [Heroicons](https://heroicons.com/) - Beautiful hand-crafted SVG icons, by the makers of Tailwind CSS.
+- [Heyicons](https://heyicons.vercel.app/) - 120 MIT-licensed UI icons in five matching styles, with typed React components and downloadable SVGs.
 - [Feather](https://feathericons.com/) - A collection of open-source icons designed to be simple and consistent.
 - [Ionicons](https://ionicons.com/) - Beautifully crafted icons for mobile, web, and desktop apps, provided as SVG and font for easy integration.
 - [Streamline Icons](https://streamlineicons.com/) - A vast collection of beautifully designed icons in various styles, perfect for UI design.
